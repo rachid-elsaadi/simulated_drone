@@ -1,0 +1,62 @@
+{
+  "calm": {
+    "PID": {
+      "mean_rms_error_cm": 19.93841831292262,
+      "worst_max_error_cm": 42.75957992275225,
+      "mean_doppler_truth_error_hz": 0.14785395779364982,
+      "all_landed": true
+    },
+    "PID + observer": {
+      "mean_rms_error_cm": 3.953748433526661,
+      "worst_max_error_cm": 13.38647599604576,
+      "mean_doppler_truth_error_hz": 0.12591952932030526,
+      "all_landed": true
+    },
+    "PID + observer + AI": {
+      "mean_rms_error_cm": 3.2075573588647397,
+      "worst_max_error_cm": 13.999727112143098,
+      "mean_doppler_truth_error_hz": 0.10770910480531298,
+      "all_landed": true
+    }
+  },
+  "windy": {
+    "PID": {
+      "mean_rms_error_cm": 27.91548491777357,
+      "worst_max_error_cm": 67.66042699170528,
+      "mean_doppler_truth_error_hz": 0.277539280624348,
+      "all_landed": true
+    },
+    "PID + observer": {
+      "mean_rms_error_cm": 4.333470559445224,
+      "worst_max_error_cm": 16.74549932506658,
+      "mean_doppler_truth_error_hz": 0.11971006965771111,
+      "all_landed": true
+    },
+    "PID + observer + AI": {
+      "mean_rms_error_cm": 3.586332749427611,
+      "worst_max_error_cm": 19.21386698070245,
+      "mean_doppler_truth_error_hz": 0.1076141809777183,
+      "all_landed": true
+    }
+  },
+  "storm": {
+    "PID": {
+      "mean_rms_error_cm": 78.92803057516211,
+      "worst_max_error_cm": 146.77945391231398,
+      "mean_doppler_truth_error_hz": 0.5353599618795218,
+      "all_landed": true
+    },
+    "PID + observer": {
+      "mean_rms_error_cm": 7.9500977276108005,
+      "worst_max_error_cm": 111.38216775173792,
+      "mean_doppler_truth_error_hz": 0.190315674001698,
+      "all_landed": true
+    },
+    "PID + observer + AI": {
+      "mean_rms_error_cm": 7.99557848694348,
+      "worst_max_error_cm": 112.28490245978107,
+      "mean_doppler_truth_error_hz": 0.23728341776425882,
+      "all_landed": true
+    }
+  }
+}

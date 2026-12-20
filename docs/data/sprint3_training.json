@@ -1,0 +1,30 @@
+{
+  "dagger_rounds": 2,
+  "flights_per_round": 42,
+  "validation_flights": 6,
+  "train_samples": 1357140,
+  "val_samples": 72438,
+  "n_inputs": 37,
+  "hidden": [
+    48,
+    48
+  ],
+  "parameters": 4225,
+  "inputs": "plan+history",
+  "horizon_s": 0.05,
+  "epochs": 30,
+  "final_train_mse": 0.0031278014532464594,
+  "final_val_mse": 0.003108838079867366,
+  "val_mse_observer_only": 0.008951866475012425,
+  "train_time_s": 658.1,
+  "window": 32,
+  "sample_dt": 0.01,
+  "scale": 3.0,
+  "preview_s": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ]
+}

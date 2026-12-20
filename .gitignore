@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Generated outputs (re-create with run_all.py). Key figures live in docs/figures/.
+results/
+
+# Partial renders
+*.part.mp4
