@@ -1,0 +1,30 @@
+[
+  {
+    "mission": "square",
+    "duration_s": 71.936,
+    "path_length_m": 100.44504451699207,
+    "max_speed_mps": 3.1107266616052707,
+    "max_altitude_m": 10.021757208621986,
+    "rms_tracking_error_m": 0.06909760788916727,
+    "max_tracking_error_m": 0.13170998342331594,
+    "max_tilt_deg": 10.910568506696709,
+    "final_position_error_m": 0.0035885411012308217,
+    "landed": true,
+    "motor_saturation_pct": 0.0,
+    "wall_time_s": 19.47
+  },
+  {
+    "mission": "square_wind",
+    "duration_s": 71.936,
+    "path_length_m": 100.65720290879062,
+    "max_speed_mps": 3.136988545706605,
+    "max_altitude_m": 10.018290498762118,
+    "rms_tracking_error_m": 0.105111579149797,
+    "max_tracking_error_m": 0.2554677369461159,
+    "max_tilt_deg": 13.19297599988333,
+    "final_position_error_m": 0.07482728252680458,
+    "landed": true,
+    "motor_saturation_pct": 0.0,
+    "wall_time_s": 21.54
+  }
+]
